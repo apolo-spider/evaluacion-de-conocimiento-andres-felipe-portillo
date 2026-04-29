@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contáctenos</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Formulario de Contacto</h1>
+</header>
+
+<main>
+    <form>
+
+        <section>
+            <label>Nombre:</label>
+            <input type="text" required>
+        </section>
+
+        <section>
+            <label>Email:</label>
+            <input type="email" required>
+        </section>
+
+        <section>
+            <p>Tipo de usuario:</p>
+
+            <label>
+                <input type="radio" name="usuario"> Estudiante
+            </label>
+
+            <label>
+                <input type="radio" name="usuario"> Profesional
+            </label>
+        </section>
+
+        <section>
+            <p>Intereses:</p>
+
+            <label>
+                <input type="checkbox"> Frontend
+            </label>
+
+            <label>
+                <input type="checkbox"> Backend
+            </label>
+        </section>
+
+        <section>
+            <label>Lenguaje favorito:</label>
+            <select>
+                <option>JavaScript</option>
+                <option>Python</option>
+                <option>Java</option>
+            </select>
+        </section>
+
+        <section>
+            <label>Mensaje:</label>
+            <textarea></textarea>
+        </section>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+</main>
+
+<footer>
+    <p>Formulario de contacto</p>
+</footer>
+
+</body>
+</html>
